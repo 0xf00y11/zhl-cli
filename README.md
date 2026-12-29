@@ -3,6 +3,8 @@
 **简体中文** | [English](README.en.md)
 
 [![CI](https://github.com/0xf00y11/zhl-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/0xf00y11/zhl-cli/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/0xf00y11/zhl-cli)](https://github.com/0xf00y11/zhl-cli/releases)
+[![Website](https://img.shields.io/badge/website-GitHub%20Pages-blue.svg)](https://0xf00y11.github.io/zhl-cli/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Rust](https://img.shields.io/badge/rust-stable-orange.svg)
 
