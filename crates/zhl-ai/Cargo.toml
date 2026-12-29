@@ -1,0 +1,14 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: zhl AI 研判辅助（OpenAI 兼容 / Anthropic，显式开启，带引用校验）
+[package]
+name = "zhl-ai"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+zhl-core = { path = "../zhl-core" }
+serde_json.workspace = true
+anyhow.workspace = true
+ureq = { version = "2", features = ["json"] }

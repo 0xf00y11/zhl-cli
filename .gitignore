@@ -1,0 +1,32 @@
+# 构建产物
+/target
+
+# 证据包与报告（可能含主机敏感数据，禁止提交）
+/zhl-pack*/
+/zhl-cli-pack*/
+/pack-demo*/
+/zhlpack*/
+*.zhlpack/
+/*.report.md
+/*.report.html
+/report.md
+/report.html
+
+# 个人覆写与本地临时文件
+AGENTS.override.md
+*.local
+.DS_Store
+
+# 本地函数/编辑器
+.idea/
+.vscode/
+*.swp
+
+# AI 工具链规则文件（仅本地开发用，不随源码发布）
+/AGENTS.md
+/CLAUDE.md
+/GEMINI.md
+/.codex-local.md
+/.codex-rules/
+/.claude/
+/.codex/

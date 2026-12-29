@@ -1,0 +1,13 @@
+# 作者: 0xf00y11 | 日期: 2026-12-28 | 许可证: MIT
+minerd
+xmrig
+kinsing
+kdevtmpfsi
+watchbog
+kworkerds
+stratum+tcp
+--donate-level
+masscan
+sqlmap
+hydra
+aircrack

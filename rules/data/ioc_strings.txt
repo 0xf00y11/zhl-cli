@@ -1,0 +1,8 @@
+# 作者: 0xf00y11 | 日期: 2026-12-28 | 许可证: MIT
+# 通用可疑字符串/行为特征（自行编写的起步规则集，可在合规前提下扩充）
+stratum+tcp://
+/dev/tcp/
+LD_PRELOAD=
+base64 -d
+base64 --decode
+chmod +s

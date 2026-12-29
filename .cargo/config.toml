@@ -1,0 +1,8 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: 面向 Linux 发布目标的静态链接构建参数（抗 ld.so.preload / LD_PRELOAD 劫持）
+
+[target.x86_64-unknown-linux-musl]
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[target.aarch64-unknown-linux-musl]
+rustflags = ["-C", "target-feature=+crt-static"]

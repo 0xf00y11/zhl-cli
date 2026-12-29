@@ -1,0 +1,31 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: zhl-cli 工作区配置
+[workspace]
+resolver = "2"
+members = [
+    "crates/zhl-core",
+    "crates/zhl-collect",
+    "crates/zhl-detect",
+    "crates/zhl-correlate",
+    "crates/zhl-report",
+    "crates/zhl-ai",
+    "crates/zhl-cli",
+]
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+authors = ["0xf00y11"]
+license = "MIT"
+repository = "https://github.com/0xf00y11/zhl-cli"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+sha2 = "0.10"
+hex = "0.4"
+walkdir = "2"
+regex = "1"
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }

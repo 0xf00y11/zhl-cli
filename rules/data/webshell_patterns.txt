@@ -1,0 +1,6 @@
+# 作者: 0xf00y11 | 日期: 2026-12-28 | 许可证: MIT | 格式: 名称|正则
+php-eval-post|(?i)\beval\s*\(\s*\$_(POST|GET|REQUEST|COOKIE)\b
+php-assert-post|(?i)\bassert\s*\(\s*\$_(POST|GET|REQUEST)\b
+php-command-exec|(?i)\b(system|shell_exec|passthru|popen)\s*\(\s*\$_(POST|GET|REQUEST)
+jsp-runtime-exec|(?i)Runtime\.getRuntime\(\)\.exec\(
+php-webshell-tag|(?i)\$_(POST|GET)\s*\[[^\]]+\]\s*;.*\b(eval|system|exec)

@@ -1,0 +1,18 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: zhl 检测器（基于证据包的事实做确定性检测）
+[package]
+name = "zhl-detect"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+zhl-core = { path = "../zhl-core" }
+serde.workspace = true
+serde_json.workspace = true
+regex.workspace = true
+anyhow.workspace = true
+chrono.workspace = true
+aho-corasick = "1"
+yara-x = "1"

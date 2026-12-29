@@ -1,0 +1,26 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: zhl-cli 命令行入口
+[package]
+name = "zhl-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "烛龙 (zhl-cli) · 专业应急响应系统 — Linux 主机入侵排查与取证分析系统"
+
+[[bin]]
+name = "zhl-cli"
+path = "src/main.rs"
+
+[dependencies]
+zhl-core = { path = "../zhl-core" }
+zhl-collect = { path = "../zhl-collect" }
+zhl-detect = { path = "../zhl-detect" }
+zhl-correlate = { path = "../zhl-correlate" }
+zhl-report = { path = "../zhl-report" }
+zhl-ai = { path = "../zhl-ai" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }
+clap.workspace = true
+anyhow.workspace = true

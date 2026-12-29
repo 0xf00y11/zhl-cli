@@ -1,0 +1,6 @@
+# 作者: 0xf00y11 | 日期: 2026-12-28 | 许可证: MIT | 格式: 特征名|路径或路径前缀
+demo-preload|/tmp/rootkit.so
+devtux-addr|/dev/tux/.addr
+devtux-proc|/dev/tux/.proc
+libgh-cleaner|/lib/.libgh-gh
+bkit-tmp|/tmp/.bkp

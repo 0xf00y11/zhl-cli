@@ -1,0 +1,25 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: zhl 只读采集器
+[package]
+name = "zhl-collect"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+zhl-core = { path = "../zhl-core" }
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+sha2.workspace = true
+hex.workspace = true
+walkdir.workspace = true
+regex.workspace = true
+anyhow.workspace = true
+flate2 = "1"
+lzma-rs = "0.3"
+libc = "0.2"
+
+[dev-dependencies]
+serde_json.workspace = true

@@ -1,0 +1,15 @@
+# 编码: UTF-8 | 作者: 0xf00y11 | 日期: 2026-12-28
+# 功能描述: zhl 关联引擎（入口候选、攻击链路、时间线）
+[package]
+name = "zhl-correlate"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+zhl-core = { path = "../zhl-core" }
+zhl-detect = { path = "../zhl-detect" }
+serde_json.workspace = true
+anyhow.workspace = true
+chrono.workspace = true
