@@ -6,7 +6,7 @@
       "source_url": "repo://rules/data/ioc_strings.txt",
       "license": "MIT",
       "acquired_at": "2026-12-28",
-      "sha256": "4d9d8a0020cde7c61f670fb4f540e825dfe24b3f867368e560efeae1d1dd2e3c"
+      "sha256": "4f50022298ddb5857c03b2198c348677d275045efc969f7664a9cb068cf60eec"
     },
     {
       "path": "data/keywords.txt",
@@ -14,7 +14,7 @@
       "source_url": "repo://rules/data/keywords.txt",
       "license": "MIT",
       "acquired_at": "2026-12-28",
-      "sha256": "0eb48b3f6c86a9c19748c33fe2c536e33b5cb4a85b41161bc187a3b1e0395800"
+      "sha256": "c51e9117616a642a2bd6f19267e208c5a897bcbf0d0a3a8597bde07d28fac862"
     },
     {
       "path": "data/ports.txt",
@@ -22,7 +22,7 @@
       "source_url": "repo://rules/data/ports.txt",
       "license": "MIT",
       "acquired_at": "2026-12-28",
-      "sha256": "cbae80456a922aa9fef0a9b78e13bebd11c2a4e75110696ed46b2d9fcca578bf"
+      "sha256": "dff9916ec2443e69b12870c81c6a516822b2ecfece2d2725d27c3f6d86ac935f"
     },
     {
       "path": "data/rootkit_paths.txt",
@@ -30,7 +30,7 @@
       "source_url": "repo://rules/data/rootkit_paths.txt",
       "license": "MIT",
       "acquired_at": "2026-12-28",
-      "sha256": "15003cfc763baa3bb35a1e633397932a8d1fa8b0c16ab3773449c8f6fa7b93d0"
+      "sha256": "7124e57dfa86168fd11c68c23d3fce85bd81da8e919738f0df6644a103d2309f"
     },
     {
       "path": "data/webshell_patterns.txt",
@@ -38,7 +38,7 @@
       "source_url": "repo://rules/data/webshell_patterns.txt",
       "license": "MIT",
       "acquired_at": "2026-12-28",
-      "sha256": "63ffa2d5db19d8224a5fb07c5dfeb126c947884260246109298371b1b1c6797c"
+      "sha256": "feac1bb75f077882248d84f8a0d69031fb4c087ec9d02cc5e310c67412ed4711"
     },
     {
       "path": "data/webshell/webshell_demo.yar",
@@ -46,7 +46,7 @@
       "source_url": "repo://rules/data/webshell/webshell_demo.yar",
       "license": "MIT",
       "acquired_at": "2026-12-28",
-      "sha256": "ab0e94105e9309d82ae607f8bdf06b55105bcf13cd7d5fc126795665718e9350"
+      "sha256": "35e61ff4020ec96b1ff171584d11bd20c7a666529d15f3e625f371d0084250ea"
     }
   ]
 }
